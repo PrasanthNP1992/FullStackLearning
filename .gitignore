@@ -1,0 +1,14 @@
+# ---------- Build output (re-created by every build) ----------
+backend/target/
+# (frontend/.gitignore already ignores node_modules, dist and .angular/cache)
+
+# ---------- Editors / OS ----------
+.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json
+Thumbs.db
+.DS_Store
+
+# ---------- Logs ----------
+*.log
