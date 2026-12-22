@@ -1,0 +1,6 @@
+# Files Docker should NOT send into the build.
+# node_modules is huge and gets installed fresh inside the image by "npm ci".
+node_modules/
+dist/
+.angular/
+*.log

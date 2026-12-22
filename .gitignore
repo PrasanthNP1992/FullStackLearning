@@ -12,3 +12,7 @@ Thumbs.db
 
 # ---------- Logs ----------
 *.log
+
+# PC-specific certificates for Docker builds (see backend/certs/README.md)
+backend/certs/*.crt
+frontend/certs/*.crt

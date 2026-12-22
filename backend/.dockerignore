@@ -1,0 +1,6 @@
+# Files Docker should NOT send into the build (keeps it fast and clean).
+target/
+database/
+*.log
+.idea/
+*.iml
